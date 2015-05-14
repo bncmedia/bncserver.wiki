@@ -1,0 +1,1 @@
+Welcome to BNC MEDIA SERVER
